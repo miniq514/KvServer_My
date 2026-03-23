@@ -1,0 +1,5 @@
+/home/admin/KVstorageBaseRaft-cpp-main/My_Kv/src/build/CMakeFiles/mprpc_lib.dir
+/home/admin/KVstorageBaseRaft-cpp-main/My_Kv/src/build/CMakeFiles/provider_test.dir
+/home/admin/KVstorageBaseRaft-cpp-main/My_Kv/src/build/CMakeFiles/client_test.dir
+/home/admin/KVstorageBaseRaft-cpp-main/My_Kv/src/build/CMakeFiles/edit_cache.dir
+/home/admin/KVstorageBaseRaft-cpp-main/My_Kv/src/build/CMakeFiles/rebuild_cache.dir

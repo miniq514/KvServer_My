@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package my_kv;
+
+option cc_generic_services = true;
+
+message LoginRequest {
+    bytes name = 1;
+    bytes pwd = 2;
+}
+
+message LoginResponse {
+    int32 errcode = 1;
+    bytes errmsg = 2;
+    bool success = 3;
+}
+
+service UserService {
+    rpc Login(LoginRequest) returns(LoginResponse);
+}

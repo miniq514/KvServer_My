@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmprpc_lib.a CMakeFiles/mprpc_lib.dir/rpc/mprpcchannel.cpp.o CMakeFiles/mprpc_lib.dir/rpc/mprpccontroller.cpp.o CMakeFiles/mprpc_lib.dir/rpc/mprpcconfig.cpp.o CMakeFiles/mprpc_lib.dir/rpc/rpcprovider.cpp.o CMakeFiles/mprpc_lib.dir/rpc/rpcheader.pb.cc.o CMakeFiles/mprpc_lib.dir/raftRpcPro/raftRPC.pb.cc.o CMakeFiles/mprpc_lib.dir/raftRpcPro/kvServerRPC.pb.cc.o CMakeFiles/mprpc_lib.dir/common/util.cpp.o
+/usr/bin/ranlib libmprpc_lib.a

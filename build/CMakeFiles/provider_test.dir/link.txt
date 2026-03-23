@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/provider_test.dir/src/rpc/test_provider.cpp.o CMakeFiles/provider_test.dir/src/rpc/user.pb.cc.o -o provider_test  libmprpc_lib.a /usr/lib/x86_64-linux-gnu/libprotobuf.so -lmuduo_net -lmuduo_base -lpthread -lz /usr/lib/x86_64-linux-gnu/libboost_serialization.so.1.74.0 

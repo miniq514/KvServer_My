@@ -1,0 +1,2 @@
+/usr/bin/ar qc /home/admin/KVstorageBaseRaft-cpp-main/My_Kv/lib/librpc_lib.a CMakeFiles/rpc_lib.dir/mprpcchannel.cpp.o CMakeFiles/rpc_lib.dir/mprpcconfig.cpp.o CMakeFiles/rpc_lib.dir/mprpccontroller.cpp.o CMakeFiles/rpc_lib.dir/rpcheader.pb.cc.o CMakeFiles/rpc_lib.dir/rpcheader.pb.cpp.o CMakeFiles/rpc_lib.dir/rpcprovider.cpp.o CMakeFiles/rpc_lib.dir/test_client.cpp.o CMakeFiles/rpc_lib.dir/test_provider.cpp.o CMakeFiles/rpc_lib.dir/user.pb.cc.o CMakeFiles/rpc_lib.dir/__/common/util.cpp.o
+/usr/bin/ranlib /home/admin/KVstorageBaseRaft-cpp-main/My_Kv/lib/librpc_lib.a
